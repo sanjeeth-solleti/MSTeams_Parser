@@ -1,4 +1,4 @@
-# Microsoft Teams Forensic Suite
+# Microsoft Teams Parser
 
 A standalone digital forensics tool for parsing, analyzing and viewing **Microsoft Teams** artifacts. Each investigation is organized into its own self-contained **case**, with a Teams-style desktop viewer, searchable data and CSV reports.
 
@@ -173,11 +173,6 @@ CSV files are UTF-8 with BOM, so they open correctly in Excel. A case folder is 
 - Close Teams before copying the live folders so LevelDB files are not locked or mid-write.
 - Treat the output as a **reconstruction**. Deleted or overwritten LevelDB records may be partial, and message edit/delete flags depend on what remains on disk.
 - Document the tool version, the date and the operator in your case notes.
-
-## Limitations
-
-- Windows-focused (paths, launcher, browser detection).
-- The timezone display is fixed to UTC and IST unless you edit the code.
 - Teams storage formats change between client versions. Newer builds may need parser updates.
 - Parsing very large datasets can take a while and uses significant memory.
 
